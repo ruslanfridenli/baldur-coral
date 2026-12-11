@@ -42,3 +42,4 @@
 - patch 47 — blaze harrier — token vitals
 - patch 48 — blaze harrier — token vitals
 - patch 49 — blaze harrier — token vitals
+- patch 52 — blaze harrier — token vitals
