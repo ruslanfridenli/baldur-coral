@@ -17,3 +17,4 @@
 - patch 22 — blaze harrier — token vitals
 - patch 23 — blaze harrier — token vitals
 - patch 24 — blaze harrier — token vitals
+- patch 25 — blaze harrier — token vitals
