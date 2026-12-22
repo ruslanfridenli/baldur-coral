@@ -77,3 +77,4 @@
 - patch 37 — blaze harrier — token vitals
 - patch 5 — blaze harrier — token vitals
 - patch 6 — blaze harrier — token vitals
+- patch 7 — blaze harrier — token vitals
