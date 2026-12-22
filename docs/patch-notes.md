@@ -78,3 +78,4 @@
 - patch 5 — blaze harrier — token vitals
 - patch 6 — blaze harrier — token vitals
 - patch 7 — blaze harrier — token vitals
+- patch 8 — blaze harrier — token vitals
