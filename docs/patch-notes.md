@@ -144,3 +144,4 @@
 - patch 33 — blaze harrier — token vitals
 - patch 34 — blaze harrier — token vitals
 - patch 35 — blaze harrier — token vitals
+- patch 40 — blaze harrier — token vitals
