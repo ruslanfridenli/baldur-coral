@@ -167,3 +167,4 @@
 - patch 63 — blaze harrier — token vitals
 - patch 64 — blaze harrier — token vitals
 - patch 65 — blaze harrier — token vitals
+- patch 66 — blaze harrier — token vitals
