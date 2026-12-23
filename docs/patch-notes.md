@@ -159,3 +159,4 @@
 - patch 55 — blaze harrier — token vitals
 - patch 56 — blaze harrier — token vitals
 - patch 57 — blaze harrier — token vitals
+- patch 58 — blaze harrier — token vitals
